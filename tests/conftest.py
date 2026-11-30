@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 import subprocess
+import sys
 import warnings
 from functools import partial
 from pathlib import Path
@@ -62,7 +63,7 @@ def git_config(tmp_path_factory: pytest.TempPathFactory) -> Iterator[None]:
 
 
 @pytest.fixture(scope="session", autouse=True)
-def uv_dirs(disallow_subprocess: DisallowCallable) -> Iterator[None]:
+def uv_env(disallow_subprocess: DisallowCallable) -> Iterator[None]:
     def _uv_dir(name: str) -> Path:
         with disallow_subprocess.pause():
             return Path(
@@ -75,6 +76,9 @@ def uv_dirs(disallow_subprocess: DisallowCallable) -> Iterator[None]:
             )
 
     with pytest.MonkeyPatch.context() as mp:
+        mp.setenv(
+            "UV_PYTHON", f"{sys.version_info.major}.{sys.version_info.minor}"
+        )
         mp.delenv("UV_FROZEN", raising=False)
         mp.delenv("UV_LOCKED", raising=False)
         mp.setenv("UV_CACHE_DIR", str(_uv_dir("cache")))
