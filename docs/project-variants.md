@@ -65,7 +65,7 @@ The **Python** project variant adds Python-specific features:
 [prek]: https://prek.j178.dev/
 [pypi]: https://pypi.org
 [pytest]: https://docs.pytest.org
-[renovate-badge]: https://img.shields.io/badge/renovate-enabled-brightgreen.svg?logo=renovatebot
+[renovate-badge]: https://img.shields.io/badge/renovate-enabled-brightgreen.svg?logo=renovate&logoColor=white
 [renovate]: https://docs.renovatebot.com/
 [ruff-badge]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json
 [ruff]: https://docs.astral.sh/ruff/
