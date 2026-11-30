@@ -49,6 +49,8 @@ features common to all project variants:
     [![Copier][copier-badge]][copier-update]
     [![renovate][renovate-badge]][renovate]
 
+* [**Docker container image**][ghcr-docs] release automation via
+  [**GitHub Actions**][github-actions]
 * [**Zensical**][zensical] project documentation with automatic deployment to
   [**GitHub Pages**][github-pages]
 
@@ -62,8 +64,8 @@ The **Python** project variant adds Python-specific features:
     [![ruff][ruff-badge]][ruff]
     [![ty][ty-badge]][ty]
 
-* [**PyPI package**][pypi] and [**container image**][ghcr-docs] release
-  automation via [**GitHub Actions**][github-actions]
+* [**PyPI package**][pypi] release automation via
+  [**GitHub Actions**][github-actions]
 * [**pytest**][pytest] test framework with [**codecov.io**][codecovio] support
 
 ## Credits
