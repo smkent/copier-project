@@ -85,7 +85,9 @@ class MiseManager:
             [
                 p
                 for p in os.environ.get("PATH", "").split(os.pathsep)
-                if p and not Path(p).is_relative_to(self.live_data_dir)
+                if p
+                and not Path(p).is_relative_to(self.live_data_dir)
+                and Path(p) != Path.home() / ".cargo" / "bin"
             ]
         )
         return base_env | {
