@@ -12,7 +12,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -93,7 +93,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   "pipx:zensical" = "latest"
@@ -173,7 +173,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -254,7 +254,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -320,7 +320,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -385,7 +385,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -451,7 +451,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -534,7 +534,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
@@ -616,7 +616,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -699,7 +699,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -767,7 +767,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
@@ -834,7 +834,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -902,7 +902,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -985,7 +985,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -1068,7 +1068,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -1151,7 +1151,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -1234,7 +1234,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
@@ -1314,7 +1314,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"

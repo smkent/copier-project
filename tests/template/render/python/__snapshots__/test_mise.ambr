@@ -13,7 +13,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -142,7 +142,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -271,7 +271,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -400,7 +400,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -536,7 +536,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -672,7 +672,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -808,7 +808,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -923,7 +923,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1038,7 +1038,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1153,7 +1153,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -1275,7 +1275,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -1397,7 +1397,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -1519,7 +1519,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1653,7 +1653,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1787,7 +1787,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1921,7 +1921,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -2062,7 +2062,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -2203,7 +2203,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -2344,7 +2344,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2464,7 +2464,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2584,7 +2584,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2704,7 +2704,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -2831,7 +2831,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -2958,7 +2958,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -3085,7 +3085,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3214,7 +3214,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3343,7 +3343,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3472,7 +3472,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -3608,7 +3608,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -3744,7 +3744,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -3880,7 +3880,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3995,7 +3995,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4110,7 +4110,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4225,7 +4225,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -4347,7 +4347,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -4469,7 +4469,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -4591,7 +4591,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4725,7 +4725,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4859,7 +4859,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4993,7 +4993,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -5134,7 +5134,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -5275,7 +5275,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -5416,7 +5416,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5536,7 +5536,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5656,7 +5656,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5776,7 +5776,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -5903,7 +5903,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6030,7 +6030,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6157,7 +6157,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6298,7 +6298,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6439,7 +6439,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6580,7 +6580,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6721,7 +6721,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -6859,7 +6859,7 @@
   ]
   
   [tools]
-  betterleaks = "latest"
+  betterleaks = "1"
   jactionlint = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
