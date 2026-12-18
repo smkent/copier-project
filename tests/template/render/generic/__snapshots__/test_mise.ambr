@@ -452,7 +452,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -535,7 +535,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   "pipx:zensical" = "latest"
@@ -617,7 +617,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -700,7 +700,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -768,7 +768,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -835,7 +835,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -903,7 +903,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -986,7 +986,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1069,7 +1069,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1152,7 +1152,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1235,7 +1235,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1315,7 +1315,7 @@
   
   [tools]
   betterleaks = "1"
-  jactionlint = "latest"
+  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
