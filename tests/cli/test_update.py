@@ -417,12 +417,17 @@ def test_main_update_mise_config_moved(
     end_ref: str,
 ) -> None:
     def _postcreate(project: Path) -> None:
+        mise_toml = project / "mise.toml"
         if not (project / "mise.toml").is_file():
             return
+        mise_toml_content = mise_toml.read_text().replace(
+            'betterleaks = "latest"', 'betterleaks = "1"'
+        )
+        mise_toml.write_text(mise_toml_content)
         for cmd in (
             ["git", "mv", "mise.toml", ".mise.toml"],
             ["git", "add", "."],
-            ["git", "commit", "-n", "-m", "Add conflicting change"],
+            ["git", "commit", "-n", "-m", "Move mise.toml to .mise.toml"],
             ["git", "push"],
         ):
             with disallow_subprocess.pause():
