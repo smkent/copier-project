@@ -28,7 +28,7 @@ if TYPE_CHECKING:
 
 
 DEFAULT_BRANCH_NAME = "fhqwhgads"
-DEFAULT_END_REF = "v0.41.1"
+DEFAULT_END_REF = "v0.48.3"
 
 
 @dataclass
@@ -356,8 +356,8 @@ def test_main_update_allow_empty(
     *,
     allow_empty: bool,
 ) -> None:
-    start_ref = "v0.23.0"
-    end_ref = "v0.23.1"
+    start_ref = "v0.48.2"
+    end_ref = "v0.48.3"
     dry_run = True
     project_factory(vcs_ref=start_ref, project_visibility="public")
     expect_run.latest_ref = end_ref
