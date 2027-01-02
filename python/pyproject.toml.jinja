@@ -15,26 +15,26 @@
 {%- set tool_uv_default_groups = ["dev"] -%}
 
 {%- if project_visibility == "public" -%}
-{%- set _ = tool_uv_dependency_groups['dev'].append("pysentry-rs>=0.5") -%}
+{%- set _ = tool_uv_dependency_groups['dev'].append("pysentry-rs>=0.5,<6") -%}
 {%- endif -%}
 
 {%- if enable_commit_check -%}
-{%- set _ = tool_uv_dependency_groups['dev'].append("commit-check>=2.18") -%}
+{%- set _ = tool_uv_dependency_groups['dev'].append("commit-check>=2.18,<3") -%}
 {%- endif -%}
 
 {%- if "syrupy" in enable_features -%}
-{%- set _ = tool_uv_dependency_groups['dev'].append("syrupy>=7") -%}
+{%- set _ = tool_uv_dependency_groups['dev'].append("syrupy>=7,<8") -%}
 {%- endif -%}
 
 {%- if "xdist" in enable_features -%}
-{%- set _ = tool_uv_dependency_groups['dev'].append("pytest-xdist>=3") -%}
+{%- set _ = tool_uv_dependency_groups['dev'].append("pytest-xdist>=3,<4") -%}
 {%- endif -%}
 
 {%- if enable_docs -%}
 {%- set _ = tool_uv_dependency_groups.update({
     "docs": [
-        "mkdocstrings[python]>=1",
-        "zensical>=0.1",
+        "mkdocstrings[python]>=1,<2",
+        "zensical>=0.1,<0.2",
     ]
 }) -%}
 {%- set _ = tool_uv_default_groups.append("docs") -%}
