@@ -15,10 +15,10 @@ postinstall = [
 ]
 
 [tools]
-betterleaks = "2"
 {%- if project_visibility == "public" %}
-jactionlint = "2"
+arbitre = "3"
 {%- endif %}
+betterleaks = "2"
 {%- block bump_my_version_tool %}
 "pipx:bump-my-version" = "latest"
 {%- endblock %}

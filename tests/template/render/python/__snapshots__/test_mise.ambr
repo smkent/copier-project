@@ -400,8 +400,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -536,8 +536,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -672,8 +672,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1153,8 +1153,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1275,8 +1275,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1397,8 +1397,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -1921,8 +1921,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2062,8 +2062,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2203,8 +2203,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2704,8 +2704,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2831,8 +2831,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -2958,8 +2958,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3472,8 +3472,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3608,8 +3608,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -3744,8 +3744,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4225,8 +4225,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4347,8 +4347,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4469,8 +4469,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -4993,8 +4993,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5134,8 +5134,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5275,8 +5275,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5776,8 +5776,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -5903,8 +5903,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6030,8 +6030,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6157,8 +6157,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6298,8 +6298,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6439,8 +6439,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6580,8 +6580,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6721,8 +6721,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
@@ -6859,8 +6859,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:copier" = "latest"
   prek = "latest"
   taplo = "latest"
