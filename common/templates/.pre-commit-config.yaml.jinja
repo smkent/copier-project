@@ -22,7 +22,7 @@ repos:
 {%- set extra_builtin_hooks %}{% block extra_builtin_hooks %}{% endblock %}{% endset -%}
 {{- blocks.put(extra_builtin_hooks, indent=6) }}
   - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-    rev: v2.16.0
+    rev: v2.17.0
     hooks:
       - id: pretty-format-yaml
         args: [--autofix, --offset, '2']
