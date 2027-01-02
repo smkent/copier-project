@@ -14,10 +14,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -143,10 +143,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -272,10 +272,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -402,10 +402,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -538,10 +538,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -674,10 +674,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -809,10 +809,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -924,10 +924,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -1039,10 +1039,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -1155,10 +1155,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -1277,10 +1277,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -1399,10 +1399,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -1520,10 +1520,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -1654,10 +1654,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -1788,10 +1788,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -1923,10 +1923,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -2064,10 +2064,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -2205,10 +2205,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -2345,10 +2345,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -2465,10 +2465,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -2585,10 +2585,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -2706,10 +2706,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -2833,10 +2833,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -2960,10 +2960,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -3086,10 +3086,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -3215,10 +3215,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -3344,10 +3344,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -3474,10 +3474,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -3610,10 +3610,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -3746,10 +3746,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -3881,10 +3881,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -3996,10 +3996,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -4111,10 +4111,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -4227,10 +4227,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -4349,10 +4349,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -4471,10 +4471,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -4592,10 +4592,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -4726,10 +4726,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -4860,10 +4860,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -4995,10 +4995,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -5136,10 +5136,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -5277,10 +5277,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -5417,10 +5417,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -5537,10 +5537,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -5657,10 +5657,10 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.build]
   description = "Build distribution package"
@@ -5778,10 +5778,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -5905,10 +5905,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6032,10 +6032,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6159,10 +6159,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6300,10 +6300,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6441,10 +6441,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6582,10 +6582,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6723,10 +6723,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"
@@ -6861,10 +6861,10 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.audit]
   description = "Run dependencies security audit"

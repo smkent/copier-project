@@ -20,22 +20,22 @@ arbitre = "3"
 {%- endif %}
 betterleaks = "2"
 {%- block bump_my_version_tool %}
-"pipx:bump-my-version" = "latest"
+"pipx:bump-my-version" = "1"
 {%- endblock %}
 {%- block check_tool %}
 {%- if enable_commit_check %}
-"pipx:commit-check" = "latest"
+"pipx:commit-check" = "2"
 {%- endif %}
 {%- endblock %}
-"pipx:copier" = "latest"
+"pipx:copier" = "9"
 {%- block zensical_tool %}
 {%- if enable_docs %}
-"pipx:zensical" = "latest"
+"pipx:zensical" = "0.1"
 {%- endif %}
 {%- endblock %}
-prek = "latest"
-taplo = "latest"
-uv = "latest"
+prek = "0.6"
+taplo = "0.10"
+uv = "0.14"
 
 {%- set tasks_start %}{% block tasks_start %}{% endblock %}{% endset -%}
 {{- blocks.put(tasks_start, blank_lines=1) }}
