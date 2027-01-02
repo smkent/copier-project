@@ -28,7 +28,7 @@ if TYPE_CHECKING:
 
 
 DEFAULT_BRANCH_NAME = "fhqwhgads"
-DEFAULT_END_REF = "v0.48.3"
+DEFAULT_END_REF = "v0.49.1"
 
 
 @dataclass
@@ -356,8 +356,8 @@ def test_main_update_allow_empty(
     *,
     allow_empty: bool,
 ) -> None:
-    start_ref = "v0.48.2"
-    end_ref = "v0.48.3"
+    start_ref = "v0.49.0"
+    end_ref = "v0.49.1"
     dry_run = True
     project_factory(vcs_ref=start_ref, project_visibility="public")
     expect_run.latest_ref = end_ref
@@ -417,13 +417,13 @@ def test_main_update_mise_config_moved(
     end_ref: str,
 ) -> None:
     def _postcreate(project: Path) -> None:
-        mise_toml = project / "mise.toml"
-        if not (project / "mise.toml").is_file():
+        if not (mise_toml := (project / "mise.toml")).is_file():
             return
-        mise_toml_content = mise_toml.read_text().replace(
-            'betterleaks = "latest"', 'betterleaks = "1"'
+        mise_toml.write_text(
+            mise_toml.read_text()
+            .replace('betterleaks = "latest"', 'betterleaks = "2"')
+            .replace('jactionlint = "latest"', 'arbitre = "3"')
         )
-        mise_toml.write_text(mise_toml_content)
         for cmd in (
             ["git", "mv", "mise.toml", ".mise.toml"],
             ["git", "add", "."],
