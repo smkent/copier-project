@@ -42,16 +42,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -187,16 +187,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -332,16 +332,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -477,16 +477,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -622,16 +622,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -767,16 +767,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -906,13 +906,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1038,13 +1038,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1178,14 +1178,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1316,14 +1316,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1448,13 +1448,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1576,13 +1576,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1712,14 +1712,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1846,14 +1846,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -1982,13 +1982,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2113,13 +2113,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2252,14 +2252,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2389,14 +2389,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2520,13 +2520,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2647,13 +2647,13 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2782,14 +2782,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -2915,14 +2915,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -3050,14 +3050,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3183,14 +3183,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3324,15 +3324,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3463,15 +3463,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3596,14 +3596,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3725,14 +3725,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3862,15 +3862,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -3997,15 +3997,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -4134,14 +4134,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4266,14 +4266,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4406,15 +4406,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4544,15 +4544,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4676,14 +4676,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4804,14 +4804,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -4940,15 +4940,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -5074,15 +5074,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -5210,14 +5210,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -5345,14 +5345,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -5488,15 +5488,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -5629,15 +5629,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -5764,14 +5764,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -5895,14 +5895,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -6034,15 +6034,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -6171,15 +6171,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -6310,14 +6310,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -6444,14 +6444,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -6586,15 +6586,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -6726,15 +6726,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -6860,14 +6860,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -6990,14 +6990,14 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -7128,15 +7128,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -7264,15 +7264,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
-    "ty>=0.0.84",
+    "ruff>=0.17,<0.18",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -7402,15 +7402,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -7538,15 +7538,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -7682,16 +7682,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -7824,16 +7824,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -7960,15 +7960,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -8092,15 +8092,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -8232,16 +8232,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -8370,16 +8370,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -8510,15 +8510,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -8645,15 +8645,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -8788,16 +8788,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -8929,16 +8929,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -9064,15 +9064,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -9195,15 +9195,15 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -9334,16 +9334,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -9471,16 +9471,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   
   [tool.bumpversion]
@@ -9615,16 +9615,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -9760,16 +9760,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -9905,16 +9905,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10050,16 +10050,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10195,16 +10195,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10340,16 +10340,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10485,16 +10485,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10630,16 +10630,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10775,16 +10775,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -10920,16 +10920,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11065,16 +11065,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11210,16 +11210,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11355,16 +11355,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11498,16 +11498,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11639,16 +11639,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11784,16 +11784,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -11927,16 +11927,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -12072,16 +12072,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
@@ -12215,16 +12215,16 @@
   
   [dependency-groups]
   dev = [
-    "bump-my-version>=1.3.0",
+    "bump-my-version>=1.3.0,<2",
     "commit-check>=2.18",
     "pysentry-rs>=0.5",
-    "pytest-cov>=7",
-    "pytest-sugar>=1",
+    "pytest-cov>=7,<8",
+    "pytest-sugar>=1,<2",
     "pytest-xdist>=3",
     "pytest>=9,<9.2",
-    "ruff>=0.17",
+    "ruff>=0.17,<0.18",
     "syrupy>=7",
-    "ty>=0.0.84",
+    "ty>=1,<2",
   ]
   docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
   
