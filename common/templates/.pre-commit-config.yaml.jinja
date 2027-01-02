@@ -31,9 +31,8 @@ repos:
     hooks:
       - id: betterleaks
         name: betterleaks
-        entry: betterleaks git . --pre-commit --staged --redact
+        entry: betterleaks fs --redact
         language: system
-        pass_filenames: false
 {%- if project_visibility == "public" %}
       - id: jactionlint
         name: jactionlint

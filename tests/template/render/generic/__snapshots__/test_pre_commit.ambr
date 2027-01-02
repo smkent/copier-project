@@ -23,9 +23,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: taplo
           name: taplo
           entry: taplo format
@@ -58,9 +57,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: jactionlint
           name: jactionlint
           entry: jactionlint --fix
@@ -102,9 +100,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: taplo
           name: taplo
           entry: taplo format
@@ -144,9 +141,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: jactionlint
           name: jactionlint
           entry: jactionlint --fix
@@ -193,9 +189,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: taplo
           name: taplo
           entry: taplo format
@@ -235,9 +230,8 @@
       hooks:
         - id: betterleaks
           name: betterleaks
-          entry: betterleaks git . --pre-commit --staged --redact
+          entry: betterleaks fs --redact
           language: system
-          pass_filenames: false
         - id: jactionlint
           name: jactionlint
           entry: jactionlint --fix
