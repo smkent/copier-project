@@ -18,7 +18,7 @@ exclude: \.ambr$
 - id: debug-statements
 {% endblock %}
 
-{% block local_hooks_after_jactionlint %}
+{% block local_hooks_after_betterleaks %}
 - id: ruff
   name: ruff
   entry: uv run ruff check --fix

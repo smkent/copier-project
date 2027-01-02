@@ -29,21 +29,21 @@ repos:
         exclude: ^\.copier-answers\.yml$
   - repo: local
     hooks:
-      - id: betterleaks
-        name: betterleaks
-        entry: betterleaks fs --redact
-        language: system
 {%- if project_visibility == "public" %}
-      - id: jactionlint
-        name: jactionlint
-        entry: jactionlint --fix
+      - id: arbitre
+        name: arbitre
+        entry: arbitre --fix
         language: system
         types:
           - yaml
         files: ^\.github/workflows/
 {%- endif %}
-{%- set local_hooks_after_jactionlint %}{% block local_hooks_after_jactionlint %}{% endblock %}{% endset -%}
-{{- blocks.put(local_hooks_after_jactionlint, indent=6) }}
+      - id: betterleaks
+        name: betterleaks
+        entry: betterleaks fs --redact
+        language: system
+{%- set local_hooks_after_betterleaks %}{% block local_hooks_after_betterleaks %}{% endblock %}{% endset -%}
+{{- blocks.put(local_hooks_after_betterleaks, indent=6) }}
       - id: taplo
         name: taplo
         entry: taplo format

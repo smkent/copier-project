@@ -73,17 +73,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix
@@ -191,17 +191,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix
@@ -314,17 +314,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix
@@ -432,17 +432,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix
@@ -554,17 +554,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix
@@ -681,17 +681,17 @@
           exclude: ^\.copier-answers\.yml$
     - repo: local
       hooks:
-        - id: betterleaks
-          name: betterleaks
-          entry: betterleaks fs --redact
-          language: system
-        - id: jactionlint
-          name: jactionlint
-          entry: jactionlint --fix
+        - id: arbitre
+          name: arbitre
+          entry: arbitre --fix
           language: system
           types:
             - yaml
           files: ^\.github/workflows/
+        - id: betterleaks
+          name: betterleaks
+          entry: betterleaks fs --redact
+          language: system
         - id: ruff
           name: ruff
           entry: uv run ruff check --fix

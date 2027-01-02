@@ -1,7 +1,7 @@
 # serializer version: 1
 # name: test_mise_config[private-enable_docs-accepted-with-disclosure]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -82,7 +82,7 @@
 # ---
 # name: test_mise_config[private-enable_docs-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -162,7 +162,7 @@
 # ---
 # name: test_mise_config[private-enable_docs-not-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -243,7 +243,7 @@
 # ---
 # name: test_mise_config[private-no-enable_docs-accepted-with-disclosure]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -309,7 +309,7 @@
 # ---
 # name: test_mise_config[private-no-enable_docs-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -374,7 +374,7 @@
 # ---
 # name: test_mise_config[private-no-enable_docs-not-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -440,7 +440,7 @@
 # ---
 # name: test_mise_config[public-enable_docs-accepted-with-disclosure]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -451,8 +451,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -523,7 +523,7 @@
 # ---
 # name: test_mise_config[public-enable_docs-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -534,8 +534,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   "pipx:zensical" = "latest"
@@ -605,7 +605,7 @@
 # ---
 # name: test_mise_config[public-enable_docs-not-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -616,8 +616,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -688,7 +688,7 @@
 # ---
 # name: test_mise_config[public-no-enable_docs-accepted-with-disclosure]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -699,8 +699,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -756,7 +756,7 @@
 # ---
 # name: test_mise_config[public-no-enable_docs-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -767,8 +767,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:copier" = "latest"
   prek = "latest"
@@ -823,7 +823,7 @@
 # ---
 # name: test_mise_config[public-no-enable_docs-not-accepted]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -834,8 +834,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -891,7 +891,7 @@
 # ---
 # name: test_mise_dependency_cooldown[P0D]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P0D"
@@ -902,8 +902,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -974,7 +974,7 @@
 # ---
 # name: test_mise_dependency_cooldown[P1D]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1D"
@@ -985,8 +985,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1057,7 +1057,7 @@
 # ---
 # name: test_mise_dependency_cooldown[P1W]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P1W"
@@ -1068,8 +1068,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1140,7 +1140,7 @@
 # ---
 # name: test_mise_dependency_cooldown[P2W]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P2W"
@@ -1151,8 +1151,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1223,7 +1223,7 @@
 # ---
 # name: test_mise_dependency_cooldown[P3D]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [settings]
   minimum_release_age = "P3D"
@@ -1234,8 +1234,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
@@ -1306,7 +1306,7 @@
 # ---
 # name: test_mise_dependency_cooldown[not-configured-use-package-manager-default]
   '''
-  min_version = "2026.10.3"
+  min_version = "2026.12.11"
   
   [hooks]
   postinstall = [
@@ -1314,8 +1314,8 @@
   ]
   
   [tools]
+  arbitre = "3"
   betterleaks = "2"
-  jactionlint = "2"
   "pipx:bump-my-version" = "latest"
   "pipx:commit-check" = "latest"
   "pipx:copier" = "latest"
