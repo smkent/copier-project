@@ -13,13 +13,13 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -94,12 +94,12 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -174,13 +174,13 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -255,12 +255,12 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -321,11 +321,11 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -386,12 +386,12 @@
   
   [tools]
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -453,13 +453,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -536,12 +536,12 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -618,13 +618,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -701,12 +701,12 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -769,11 +769,11 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -836,12 +836,12 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.lint]
   description = "Run all formatters and static checks"
@@ -904,13 +904,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -987,13 +987,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -1070,13 +1070,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -1153,13 +1153,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -1236,13 +1236,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
@@ -1316,13 +1316,13 @@
   [tools]
   arbitre = "3"
   betterleaks = "2"
-  "pipx:bump-my-version" = "latest"
-  "pipx:commit-check" = "latest"
-  "pipx:copier" = "latest"
-  "pipx:zensical" = "latest"
-  prek = "latest"
-  taplo = "latest"
-  uv = "latest"
+  "pipx:bump-my-version" = "1"
+  "pipx:commit-check" = "2"
+  "pipx:copier" = "9"
+  "pipx:zensical" = "0.1"
+  prek = "0.6"
+  taplo = "0.10"
+  uv = "0.14"
   
   [tasks.docs]
   description = "Run documentation site locally"
